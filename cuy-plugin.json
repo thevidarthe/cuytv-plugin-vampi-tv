@@ -2,7 +2,7 @@
   "id": "cuytv-plugin-vampi-tv",
   "name": "Vampi TV",
   "author": "Cuy TV",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "apiVersion": 35,
   "entry": "provider.mjs",
   "doors": [
